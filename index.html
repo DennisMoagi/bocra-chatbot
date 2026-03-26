@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>BOCRA Chatbot</title>
+  <style>
+    body {
+      font-family: Arial;
+      background: #0b1f3a;
+      color: white;
+      text-align: center;
+    }
+    #chatbox {
+      width: 90%;
+      max-width: 400px;
+      margin: auto;
+      background: white;
+      color: black;
+      padding: 10px;
+      border-radius: 10px;
+    }
+    input {
+      width: 70%;
+      padding: 10px;
+    }
+    button {
+      padding: 10px;
+      background: blue;
+      color: white;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+
+<h1>BOCRA AI Chatbot</h1>
+
+<div id="chatbox">
+  <div id="messages"></div>
+  <input id="userInput" placeholder="Ask something..." />
+  <button onclick="sendMessage()">Send</button>
+</div>
+
+<script>
+function sendMessage() {
+  let input = document.getElementById("userInput").value;
+  let messages = document.getElementById("messages");
+
+  messages.innerHTML += "<p><b>You:</b> " + input + "</p>";
+
+  let reply = "I am BOCRA chatbot 🤖. I will be upgraded soon!";
+
+  messages.innerHTML += "<p><b>Bot:</b> " + reply + "</p>";
+
+  document.getElementById("userInput").value = "";
+}
+</script>
+
+</body>
+</html>
